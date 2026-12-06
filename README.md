@@ -12,6 +12,7 @@ Every tool is MIT-licensed, has no dependencies, and is tested against real-worl
 
 | Tool | What it stops |
 |---|---|
+| **[credwatch](https://github.com/viehgroup/credwatch)** | **Credential, AI token & service-account blast-radius auditor.** Maps your Non-Human Identity (NHI) BOM, wildcard IAM, Kubernetes `cluster-admin`, credential reuse, and exposed AI/MCP secrets. |
 | **[ciwatch](https://github.com/viehgroup/ciwatch)** | **GitHub Actions security auditor & CI tampering forensics.** Catches `pull_request_target` PwnRequests, unpinned actions, AI-in-CI leaks, and `wfx`-style reverted CI secret stealers. |
 | **[mcpwatch](https://github.com/viehgroup/mcpwatch)** | **Runtime MCP firewall & anti-rug-pull proxy.** Blocks MCP tool-schema mutations (SHA-256 lockfile), live secret exfiltration (DLP), hidden prompt injections, and exposed local/LAN AI ports. |
 | **[scriptwatch](https://github.com/viehgroup/scriptwatch)** | Hacked third-party scripts. Watches the scripts your website loads and warns when one is new, changes or starts skimming cards, as in the November 2026 Optimizely attack on Zoom, the BBC and 176 other sites. |
