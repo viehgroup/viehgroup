@@ -12,6 +12,7 @@ Every tool is MIT-licensed, has no dependencies, and is tested against real-worl
 
 | Tool | What it stops |
 |---|---|
+| **[sandboxwatch](https://github.com/viehgroup/sandboxwatch)** | **AI agent sandbox, DevContainer & Docker security auditor.** Checks Docker Sandboxes for `CVE-2026-136998` and audits DevContainers, Compose files & Dockerfiles for breakout and host-key mount risks. |
 | **[credwatch](https://github.com/viehgroup/credwatch)** | **Credential, AI token & service-account blast-radius auditor.** Maps your Non-Human Identity (NHI) BOM, wildcard IAM, Kubernetes `cluster-admin`, credential reuse, and exposed AI/MCP secrets. |
 | **[ciwatch](https://github.com/viehgroup/ciwatch)** | **GitHub Actions security auditor & CI tampering forensics.** Catches `pull_request_target` PwnRequests, unpinned actions, AI-in-CI leaks, and `wfx`-style reverted CI secret stealers. |
 | **[mcpwatch](https://github.com/viehgroup/mcpwatch)** | **Runtime MCP firewall & anti-rug-pull proxy.** Blocks MCP tool-schema mutations (SHA-256 lockfile), live secret exfiltration (DLP), hidden prompt injections, and exposed local/LAN AI ports. |
